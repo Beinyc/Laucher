@@ -1,0 +1,12 @@
+{
+  "players": [
+    {
+      "username": "player1",
+      "password": "12345"
+    },
+    {
+      "username": "player2",
+      "password": "qwerty"
+    }
+  ]
+}
